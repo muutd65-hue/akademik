@@ -1,6 +1,6 @@
 <?php
 
-require_once "../config.php";
+require_once "../../config.php";
 require_once "../helpers/response.php";
 
 $method = $_SERVER['REQUEST_METHOD'];
@@ -102,8 +102,7 @@ switch($method) {
     }
 
     // Simpan data
-    $q = "INSERT INTO mahasiswa (nama, nim, jurusan_id, created_at)
-          VALUES (?, ?, ?, CURDATE())";
+    $q = "INSERT INTO mahasiswa (nama, nim, jurusan_id) VALUES (?, ?, ?)";
 
     $stmt = mysqli_prepare($koneksi, $q);
     mysqli_stmt_bind_param($stmt, "ssi", $nama, $nim, $jurusan_id);

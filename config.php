@@ -1,6 +1,6 @@
 <?php
 
-require_once __DIR__ . "/helpers/response.php";
+require_once __DIR__ . "/akademik/helpers/response.php";
 
 mysqli_report(MYSQLI_REPORT_OFF);
 
@@ -8,7 +8,7 @@ mysqli_report(MYSQLI_REPORT_OFF);
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db   = "db_akademik";
+$db   = "db_2511530014";
 
 // Koneksi database
 $koneksi = mysqli_connect($host, $user, $pass, $db);
